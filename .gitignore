@@ -1,0 +1,3 @@
+.DS_Store
+# Release zips are uploaded to GitHub Releases, not committed.
+dist/
