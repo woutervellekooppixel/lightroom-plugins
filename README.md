@@ -128,4 +128,4 @@ Copyright (c) 2026 Wouter Vellekoop
 
 Adobe, Lightroom and Photoshop are trademarks of Adobe. These plug-ins are not affiliated with or endorsed by Adobe.
 
-Made by [Wouter Vellekoop](https://wouter.photo), concert and event photographer. More free tools: [Snelkeus](https://github.com/woutervellekooppixel/snelkeus) (culling and IPTC for macOS) and [Stage Fix](https://github.com/woutervellekooppixel/stage-fix) (Lightroom presets for stage light).
+Made by [Wouter Vellekoop](https://wouter.photo), concert and event photographer. More free tools: [Pitpick](https://github.com/woutervellekooppixel/pitpick) (culling and IPTC for macOS) and [Stage Fix](https://github.com/woutervellekooppixel/stage-fix) (Lightroom presets for stage light).
