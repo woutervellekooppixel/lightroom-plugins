@@ -28,6 +28,14 @@ My Export/
 
 ### Install
 
+**From Terminal** (Mac), in one line. Lightroom Classic loads plug-ins from this folder automatically; restart it afterwards:
+
+```sh
+mkdir -p "$HOME/Library/Application Support/Adobe/Lightroom/Modules" && curl -fsSL https://github.com/woutervellekooppixel/lightroom-plugins/releases/latest/download/CropAndRollExport.zip -o /tmp/CropAndRollExport.zip && ditto -x -k /tmp/CropAndRollExport.zip "$HOME/Library/Application Support/Adobe/Lightroom/Modules"
+```
+
+**Or by hand:**
+
 1. Download [`CropAndRollExport.zip`](https://github.com/woutervellekooppixel/lightroom-plugins/releases/latest/download/CropAndRollExport.zip) from the [latest release](https://github.com/woutervellekooppixel/lightroom-plugins/releases/latest).
 2. Unzip it. You get a folder called `CropAndRollExport.lrplugin`.
 3. Move that folder to a place where it can stay, for example `Documents/Lightroom Plug-ins`. Lightroom loads the plug-in from there every time it starts.
