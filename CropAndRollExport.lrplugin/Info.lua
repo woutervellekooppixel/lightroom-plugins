@@ -10,7 +10,7 @@ return {
   LrToolkitIdentifier = 'com.woutervellekoop.cropandroll',
   LrPluginName = 'Crop & Roll Export',
   LrPluginAuthor = 'Wouter Vellekoop',
-  LrPluginDescription = 'Sorts exported photos into folders by aspect ratio, based on the crop.',
+  LrPluginDescription = 'Sorts exported photos into folders by aspect ratio, and makes web size and high-res in one export.',
   LrPluginInfoProvider = 'PluginInfoProvider.lua',
   LrPluginInfoUrl = 'https://github.com/woutervellekooppixel/lightroom-plugins',
 
@@ -18,7 +18,12 @@ return {
     title = 'Crop & Roll Export',
     id = 'cropandroll-export',
     file = 'CropAndRollExport.lua',
+    builtInPresetsDir = 'Presets',
   },
 
-  VERSION = { major = 1, minor = 0, revision = 0, build = 0 },
+  -- Library > Plug-in Extras, and File > Plug-in Extras (also in Develop).
+  LrLibraryMenuItems = { { title = 'Make Crops...', file = 'MakeCrops.lua', enabledWhen = 'photosSelected' } },
+  LrExportMenuItems = { { title = 'Make Crops...', file = 'MakeCrops.lua', enabledWhen = 'photosSelected' } },
+
+  VERSION = { major = 1, minor = 1, revision = 0, build = 0 },
 }

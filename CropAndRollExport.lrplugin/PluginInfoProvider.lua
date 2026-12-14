@@ -45,7 +45,10 @@ function infoProvider.sectionsForTopOfDialog(f, _)
           title = table.concat({
             '- Lightroom renders the export as usual.',
             '- The plug-in reads the ratio from the crop, or from the full photo when it is not cropped.',
-            '- The exported file is moved into the matching ratio folder. Nothing is overwritten.',
+            '- The exported file is moved into the matching ratio folder.',
+            '- Each version can be switched on or off, and so can each ratio (LR-3x2, LR-4x5, HR-3x2).',
+            '- Library > Plug-in Extras > Make Crops makes virtual copies with a centered 4x5, 9x16, 1x1 or 16x9 crop.',
+            '- Files that already exist are handled as set in Existing Files, under Export Location.',
             '- Raw files exported as Original keep their XMP sidecar. Other formats never get one.',
             '- "Keep original folder structure" and "Use Lightroom folder name..." exclude each other.',
             '- Debug logging is off by default. When on, export details such as file names go to the local Lightroom log.',
